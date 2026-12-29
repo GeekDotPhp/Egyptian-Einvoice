@@ -367,6 +367,22 @@ vendor/bin/phpunit
 - **إشعارات الـ ERP مش مغطاة.** المكتبة بتقرأ إشعارات المصلحة (`notifications`)، لكن استقبال الإشعارات على السيرفر بتاعك و`Document Packages` لسه بره النطاق.
 - **rate limiting مش موزع.** بنعيد المحاولة عند 429، بس مفيش توزيع للطلبات على أكتر من عملية.
 
+## ادعم المكتبة | Support this package
+
+المكتبة دي مجانية ومفتوحة المصدر برخصة MIT. الدعم بيساعد في التطوير المستمر، ومتابعة تغييرات API والتوثيق، وتجربة الإصدارات على preprod قبل نشرها.
+
+This package is free and open source under the MIT license. Sponsorships help fund ongoing development, tracking ETA API and documentation changes, and preprod testing before releases.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GeekDotPhp)
+
+النجمة على الريبو مجانية وبتساعد ناس أكتر تلاقي المكتبة: [⭐ Star](https://github.com/GeekDotPhp/Egyptian-Einvoice).
+
+A star costs nothing and helps others find the package: [⭐ Star](https://github.com/GeekDotPhp/Egyptian-Einvoice).
+
+دعم محلي من غير GitHub: InstaPay أو فودافون كاش على `01009857176`.
+
+Local support without GitHub: InstaPay or Vodafone Cash at `01009857176`.
+
 ## الترخيص
 
 MIT — شوف [LICENSE](LICENSE).
